@@ -1,108 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
   <title>Leaderboard — Word Masters</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-
-  <nav class="nav">
-    <a href="index.html" class="nav-logo">
-      <span class="tile t-w">W</span><span class="tile t-o">O</span><span class="tile t-r">R</span><span class="tile t-d">D</span>
-      <span class="logo-text">MASTERS</span>
-    </a>
-    <ul class="nav-links">
-      <li><a href="about.html">About</a></li>
-      <li><a href="how-to-play.html">How to Play</a></li>
-      <li><a href="game-modes.html">Game Modes</a></li>
-      <li><a href="leaderboard.html">Leaderboard</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <a href="game-modes.html" class="btn btn-nav">Play Now</a>
-    <button class="nav-burger" onclick="toggleMenu()">☰</button>
-  </nav>
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="about.html">About</a>
-    <a href="how-to-play.html">How to Play</a>
-    <a href="game-modes.html">Game Modes</a>
-    <a href="leaderboard.html">Leaderboard</a>
-    <a href="contact.html">Contact</a>
+<nav class="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="tile">W</span>
+    <div class="logo-stack"><span class="logo-word">WORD</span><span class="logo-masters">MASTERS</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="how-to-play.html">How to Play</a></li>
+    <li><a href="game-modes.html">Game Modes</a></li>
+    <li><a href="leaderboard.html">Leaderboard</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="game-modes.html" class="btn btn-nav">Play Now</a>
+  <button class="nav-burger" onclick="toggleMenu()">☰</button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="about.html">About</a><a href="how-to-play.html">How to Play</a>
+  <a href="game-modes.html">Game Modes</a><a href="leaderboard.html">Leaderboard</a>
+  <a href="contact.html">Contact</a>
+</div>
+<div class="page-hero">
+  <h1>Leaderboard</h1>
+  <p>The best Word Masters on the planet, ranked by score and streak.</p>
+</div>
+<div class="container lb-full">
+  <div class="lb-tabs">
+    <button class="lb-tab active">Today</button>
+    <button class="lb-tab">This Week</button>
+    <button class="lb-tab">All Time</button>
   </div>
-
-  <div class="page-hero">
-    <h1>Leaderboard</h1>
-    <p>The best Word Masters on the planet, ranked by score and streak.</p>
+  <div class="lb-full-table">
+    <div class="lb-full-row header"><span>Rank</span><span>Player</span><span>Guesses</span><span>Score</span><span>Streak</span></div>
+    <div class="lb-full-row top3"><span class="rank gold">1</span><span>LexiconLord</span><span>2</span><span>9,840</span><span>🔥 47</span></div>
+    <div class="lb-full-row top3"><span class="rank silver">2</span><span>VowelViking</span><span>3</span><span>9,710</span><span>🔥 32</span></div>
+    <div class="lb-full-row top3"><span class="rank bronze">3</span><span>WordWitch99</span><span>3</span><span>9,605</span><span>🔥 28</span></div>
+    <div class="lb-full-row"><span class="rank">4</span><span>AlphaArcher</span><span>4</span><span>9,480</span><span>🔥 21</span></div>
+    <div class="lb-full-row"><span class="rank">5</span><span>GrammarGhost</span><span>4</span><span>9,200</span><span>🔥 19</span></div>
+    <div class="lb-full-row"><span class="rank">6</span><span>LetterLurker</span><span>4</span><span>9,100</span><span>🔥 15</span></div>
+    <div class="lb-full-row"><span class="rank">7</span><span>QuietQuill</span><span>5</span><span>8,950</span><span>🔥 14</span></div>
+    <div class="lb-full-row"><span class="rank">8</span><span>SpellingBee23</span><span>5</span><span>8,800</span><span>🔥 11</span></div>
+    <div class="lb-full-row"><span class="rank">9</span><span>NounNinja</span><span>5</span><span>8,620</span><span>🔥 9</span></div>
+    <div class="lb-full-row"><span class="rank">10</span><span>PronounPro</span><span>6</span><span>8,400</span><span>🔥 7</span></div>
   </div>
-
-  <div class="container lb-full">
-    <div class="lb-tabs">
-      <button class="lb-tab active">Today</button>
-      <button class="lb-tab">This Week</button>
-      <button class="lb-tab">All Time</button>
-    </div>
-    <div class="lb-full-table">
-      <div class="lb-full-row header">
-        <span>Rank</span>
-        <span>Player</span>
-        <span>Guesses</span>
-        <span>Score</span>
-        <span>Streak</span>
-      </div>
-      <div class="lb-full-row top3">
-        <span class="rank gold">1</span><span>LexiconLord</span><span>2</span><span>9,840</span><span>🔥 47</span>
-      </div>
-      <div class="lb-full-row top3">
-        <span class="rank silver">2</span><span>VowelViking</span><span>3</span><span>9,710</span><span>🔥 32</span>
-      </div>
-      <div class="lb-full-row top3">
-        <span class="rank bronze">3</span><span>WordWitch99</span><span>3</span><span>9,605</span><span>🔥 28</span>
-      </div>
-      <div class="lb-full-row">
-        <span class="rank">4</span><span>AlphaArcher</span><span>4</span><span>9,480</span><span>🔥 21</span>
-      </div>
-      <div class="lb-full-row">
-        <span class="rank">5</span><span>GrammarGhost</span><span>4</span><span>9,200</span><span>🔥 19</span>
-      </div>
-      <div class="lb-full-row">
-        <span class="rank">6</span><span>LetterLurker</span><span>4</span><span>9,100</span><span>🔥 15</span>
-      </div>
-      <div class="lb-full-row">
-        <span class="rank">7</span><span>QuietQuill</span><span>5</span><span>8,950</span><span>🔥 14</span>
-      </div>
-      <div class="lb-full-row">
-        <span class="rank">8</span><span>SpellingBee23</span><span>5</span><span>8,800</span><span>🔥 11</span>
-      </div>
-      <div class="lb-full-row">
-        <span class="rank">9</span><span>NounNinja</span><span>5</span><span>8,620</span><span>🔥 9</span>
-      </div>
-      <div class="lb-full-row">
-        <span class="rank">10</span><span>PronounPro</span><span>6</span><span>8,400</span><span>🔥 7</span>
+</div>
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-logo">
+      <span class="tile sm">W</span>
+      <div class="logo-stack" style="margin-left:.3rem">
+        <span class="logo-word" style="font-size:1rem">WORD</span>
+        <span class="logo-masters" style="font-size:1rem">MASTERS</span>
       </div>
     </div>
+    <nav class="footer-nav">
+      <a href="about.html">About</a><a href="how-to-play.html">How to Play</a>
+      <a href="game-modes.html">Game Modes</a><a href="leaderboard.html">Leaderboard</a>
+      <a href="contact.html">Contact</a><a href="faq.html">FAQ</a>
+    </nav>
+    <p class="footer-copy">© 2026 Word Masters. All rights reserved.</p>
   </div>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-logo">
-        <span class="tile t-w sm">W</span><span class="tile t-o sm">O</span><span class="tile t-r sm">R</span><span class="tile t-d sm">D</span>
-        <span class="logo-text">MASTERS</span>
-      </div>
-      <nav class="footer-nav">
-        <a href="about.html">About</a>
-        <a href="how-to-play.html">How to Play</a>
-        <a href="game-modes.html">Game Modes</a>
-        <a href="leaderboard.html">Leaderboard</a>
-        <a href="contact.html">Contact</a>
-        <a href="faq.html">FAQ</a>
-      </nav>
-      <p class="footer-copy">© 2026 Word Masters. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <script src="main.js"></script>
-</body>
-</html>
+</footer>
+<script src="main.js"></script></body></html>

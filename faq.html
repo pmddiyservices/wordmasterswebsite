@@ -1,121 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
   <title>FAQ — Word Masters</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-
-  <nav class="nav">
-    <a href="index.html" class="nav-logo">
-      <span class="tile t-w">W</span><span class="tile t-o">O</span><span class="tile t-r">R</span><span class="tile t-d">D</span>
-      <span class="logo-text">MASTERS</span>
-    </a>
-    <ul class="nav-links">
-      <li><a href="about.html">About</a></li>
-      <li><a href="how-to-play.html">How to Play</a></li>
-      <li><a href="game-modes.html">Game Modes</a></li>
-      <li><a href="leaderboard.html">Leaderboard</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <a href="game-modes.html" class="btn btn-nav">Play Now</a>
-    <button class="nav-burger" onclick="toggleMenu()">☰</button>
-  </nav>
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="about.html">About</a>
-    <a href="how-to-play.html">How to Play</a>
-    <a href="game-modes.html">Game Modes</a>
-    <a href="leaderboard.html">Leaderboard</a>
-    <a href="contact.html">Contact</a>
+<nav class="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="tile">W</span>
+    <div class="logo-stack"><span class="logo-word">WORD</span><span class="logo-masters">MASTERS</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="how-to-play.html">How to Play</a></li>
+    <li><a href="game-modes.html">Game Modes</a></li>
+    <li><a href="leaderboard.html">Leaderboard</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="game-modes.html" class="btn btn-nav">Play Now</a>
+  <button class="nav-burger" onclick="toggleMenu()">☰</button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="about.html">About</a><a href="how-to-play.html">How to Play</a>
+  <a href="game-modes.html">Game Modes</a><a href="leaderboard.html">Leaderboard</a>
+  <a href="contact.html">Contact</a>
+</div>
+<div class="page-hero">
+  <h1>FAQ</h1>
+  <p>Answers to the questions we hear most often.</p>
+</div>
+<div class="container">
+  <div class="faq-list">
+    <div class="faq-item"><button class="faq-q">Is Word Masters free to play? <span class="faq-icon">+</span></button><div class="faq-a">Yes — Word Masters is completely free. The Daily Challenge and Practice Mode require no account and no payment. A free account unlocks streak tracking and leaderboard placement.</div></div>
+    <div class="faq-item"><button class="faq-q">How often does the Daily Challenge reset? <span class="faq-icon">+</span></button><div class="faq-a">A new word drops every day at midnight UTC. Everyone in the world plays the same word on the same day, so comparisons and discussions are always about the same puzzle.</div></div>
+    <div class="faq-item"><button class="faq-q">What counts as a valid guess? <span class="faq-icon">+</span></button><div class="faq-a">Any real five-letter English word in our dictionary. Proper nouns, abbreviations, and made-up words won't be accepted. If a word you try isn't accepted, it simply means it's not in our word list — try a different word.</div></div>
+    <div class="faq-item"><button class="faq-q">Can the target word have repeated letters? <span class="faq-icon">+</span></button><div class="faq-a">Yes. Words like SPELL, CLASS, and FLOSS are all fair game. If you guess a letter that appears twice, the tiles will reflect each occurrence separately — so pay close attention to how many tiles light up for a given letter.</div></div>
+    <div class="faq-item"><button class="faq-q">How is my score calculated? <span class="faq-icon">+</span></button><div class="faq-a">Scores are based on how many guesses it took to solve the puzzle. Solving in 1 guess scores 10,000 points; each additional guess reduces the score. Streak bonuses add extra points for consecutive daily solves.</div></div>
+    <div class="faq-item"><button class="faq-q">I solved the puzzle — can I play again today? <span class="faq-icon">+</span></button><div class="faq-a">The Daily Challenge is one puzzle per day by design. But Practice Mode is available 24/7 with unlimited puzzles, so you can keep playing as long as you like without affecting your daily stats.</div></div>
+    <div class="faq-item"><button class="faq-q">How does Multiplayer work? <span class="faq-icon">+</span></button><div class="faq-a">In Head to Head mode, you and your opponent are given the same hidden word. You each play on your own board simultaneously — the first person to solve the word wins the round. Matches are best of three rounds.</div></div>
+    <div class="faq-item"><button class="faq-q">Is there a mobile app? <span class="faq-icon">+</span></button><div class="faq-a">Not yet, but the web version is fully optimised for mobile browsers. Just visit wordmasters.game on your phone and add it to your home screen for an app-like experience. A native app is on our roadmap!</div></div>
   </div>
-
-  <div class="page-hero">
-    <h1>FAQ</h1>
-    <p>Answers to the questions we hear most often.</p>
+</div>
+<section class="cta-banner">
+  <div class="cta-tiles-bg" id="ctaTiles"></div>
+  <div class="container cta-inner">
+    <h2>Still Have Questions?</h2>
+    <p>Our team is happy to help.</p>
+    <a href="contact.html" class="btn btn-primary btn-large">Contact Us →</a>
   </div>
-
-  <div class="container">
-    <div class="faq-list">
-
-      <div class="faq-item">
-        <button class="faq-q">Is Word Masters free to play? <span class="faq-icon">+</span></button>
-        <div class="faq-a">Yes — Word Masters is completely free. The Daily Challenge and Practice Mode require no account and no payment. A free account unlocks streak tracking and leaderboard placement.</div>
+</section><footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-logo">
+      <span class="tile sm">W</span>
+      <div class="logo-stack" style="margin-left:.3rem">
+        <span class="logo-word" style="font-size:1rem">WORD</span>
+        <span class="logo-masters" style="font-size:1rem">MASTERS</span>
       </div>
-
-      <div class="faq-item">
-        <button class="faq-q">How often does the Daily Challenge reset? <span class="faq-icon">+</span></button>
-        <div class="faq-a">A new word drops every day at midnight UTC. Everyone in the world plays the same word on the same day, so comparisons and discussions are always about the same puzzle.</div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q">What counts as a valid guess? <span class="faq-icon">+</span></button>
-        <div class="faq-a">Any real five-letter English word in our dictionary. Proper nouns, abbreviations, and made-up words won't be accepted. If a word you try isn't accepted, it simply means it's not in our word list — try a different word.</div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q">Can the target word have repeated letters? <span class="faq-icon">+</span></button>
-        <div class="faq-a">Yes. Words like SPELL, CLASS, and FLOSS are all fair game. If you guess a letter that appears twice, the tiles will reflect each occurrence separately — so pay close attention to how many tiles light up for a given letter.</div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q">How is my score calculated? <span class="faq-icon">+</span></button>
-        <div class="faq-a">Scores are based on how many guesses it took to solve the puzzle. Solving in 1 guess scores 10,000 points; each additional guess reduces the score. Streak bonuses add extra points for consecutive daily solves.</div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q">I solved the puzzle — can I play again today? <span class="faq-icon">+</span></button>
-        <div class="faq-a">The Daily Challenge is one puzzle per day by design. But Practice Mode is available 24/7 with unlimited puzzles, so you can keep playing as long as you like without affecting your daily stats.</div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q">How does Multiplayer work? <span class="faq-icon">+</span></button>
-        <div class="faq-a">In Head to Head mode, you and your opponent are given the same hidden word. You each play on your own board simultaneously — the first person to solve the word wins the round. Matches are best of three rounds.</div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q">I think I found a bug — how do I report it? <span class="faq-icon">+</span></button>
-        <div class="faq-a">Please use the Contact page to report bugs. Include your device, browser, and a short description of what happened. Our Discord community is also a great place to report issues quickly — the team checks it daily.</div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q">Is there a mobile app? <span class="faq-icon">+</span></button>
-        <div class="faq-a">Not yet, but the web version is fully optimised for mobile browsers. Just visit wordmasters.game on your phone and add it to your home screen for an app-like experience. A native app is on our roadmap!</div>
-      </div>
-
     </div>
+    <nav class="footer-nav">
+      <a href="about.html">About</a><a href="how-to-play.html">How to Play</a>
+      <a href="game-modes.html">Game Modes</a><a href="leaderboard.html">Leaderboard</a>
+      <a href="contact.html">Contact</a><a href="faq.html">FAQ</a>
+    </nav>
+    <p class="footer-copy">© 2026 Word Masters. All rights reserved.</p>
   </div>
-
-  <section class="cta-banner">
-    <div class="cta-tiles-bg" id="ctaTiles"></div>
-    <div class="container cta-inner">
-      <h2>Still Have Questions?</h2>
-      <p>Our team is happy to help.</p>
-      <a href="contact.html" class="btn btn-primary btn-large">Contact Us →</a>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-logo">
-        <span class="tile t-w sm">W</span><span class="tile t-o sm">O</span><span class="tile t-r sm">R</span><span class="tile t-d sm">D</span>
-        <span class="logo-text">MASTERS</span>
-      </div>
-      <nav class="footer-nav">
-        <a href="about.html">About</a>
-        <a href="how-to-play.html">How to Play</a>
-        <a href="game-modes.html">Game Modes</a>
-        <a href="leaderboard.html">Leaderboard</a>
-        <a href="contact.html">Contact</a>
-        <a href="faq.html">FAQ</a>
-      </nav>
-      <p class="footer-copy">© 2026 Word Masters. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <script src="main.js"></script>
-</body>
-</html>
+</footer>
+<script src="main.js"></script></body></html>
