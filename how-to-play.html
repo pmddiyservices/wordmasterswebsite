@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Play — Word Masters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      <span class="tile t-w">W</span><span class="tile t-o">O</span><span class="tile t-r">R</span><span class="tile t-d">D</span>
+      <span class="logo-text">MASTERS</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="how-to-play.html">How to Play</a></li>
+      <li><a href="game-modes.html">Game Modes</a></li>
+      <li><a href="leaderboard.html">Leaderboard</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="game-modes.html" class="btn btn-nav">Play Now</a>
+    <button class="nav-burger" onclick="toggleMenu()">☰</button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="about.html">About</a>
+    <a href="how-to-play.html">How to Play</a>
+    <a href="game-modes.html">Game Modes</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <div class="page-hero">
+    <h1>How to Play</h1>
+    <p>Everything you need to go from first guess to Word Master in minutes.</p>
+  </div>
+
+  <div class="container">
+
+    <section class="htp-section">
+      <h2 class="section-title">The Basics</h2>
+      <div class="htp-grid">
+        <div class="htp-steps-list">
+          <div class="htp-step">
+            <span class="htp-step-num">01</span>
+            <div>
+              <h4>Type Your Guess</h4>
+              <p>Enter any valid 5-letter word using the on-screen keyboard or your physical keyboard, then hit Enter.</p>
+            </div>
+          </div>
+          <div class="htp-step">
+            <span class="htp-step-num">02</span>
+            <div>
+              <h4>Read the Feedback</h4>
+              <p>Each tile flips to reveal a colour. Those colours are your clues — use them to guide your next guess.</p>
+            </div>
+          </div>
+          <div class="htp-step">
+            <span class="htp-step-num">03</span>
+            <div>
+              <h4>Narrow It Down</h4>
+              <p>Combine what you know and what you've ruled out. Eliminate letters and positions strategically.</p>
+            </div>
+          </div>
+          <div class="htp-step">
+            <span class="htp-step-num">04</span>
+            <div>
+              <h4>Solve in 6</h4>
+              <p>You have six attempts to guess the word. Solve it and share your result. Come back tomorrow!</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="colour-guide">
+            <div class="colour-row">
+              <div class="big-tile correct">B</div>
+              <div>
+                <h4>Green — Correct</h4>
+                <p>This letter is in the word AND in exactly the right position. Keep it there.</p>
+              </div>
+            </div>
+            <div class="colour-row">
+              <div class="big-tile present">R</div>
+              <div>
+                <h4>Yellow — Present</h4>
+                <p>This letter is in the word but in the wrong position. Move it somewhere else.</p>
+              </div>
+            </div>
+            <div class="colour-row">
+              <div class="big-tile absent">X</div>
+              <div>
+                <h4>Grey — Absent</h4>
+                <p>This letter does not appear anywhere in the target word. Cross it off your list.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="htp-section">
+      <h2 class="section-title">Pro Tips</h2>
+      <div class="htp-grid">
+        <div class="htp-steps-list">
+          <div class="htp-step">
+            <span class="htp-step-num">💡</span>
+            <div>
+              <h4>Start with vowel-heavy words</h4>
+              <p>Words like AUDIO, RAISE, or STARE cover common letters quickly and give you great early information.</p>
+            </div>
+          </div>
+          <div class="htp-step">
+            <span class="htp-step-num">💡</span>
+            <div>
+              <h4>Don't repeat eliminated letters</h4>
+              <p>Once a letter turns grey, avoid it in future guesses — every letter slot is valuable information.</p>
+            </div>
+          </div>
+          <div class="htp-step">
+            <span class="htp-step-num">💡</span>
+            <div>
+              <h4>Think about letter frequency</h4>
+              <p>S, T, R, N, L, E, and A are the most common English letters. Prioritise them in your opening guesses.</p>
+            </div>
+          </div>
+        </div>
+        <div class="htp-steps-list">
+          <div class="htp-step">
+            <span class="htp-step-num">💡</span>
+            <div>
+              <h4>A yellow letter isn't wasted</h4>
+              <p>A yellow tile tells you exactly which positions to avoid — that's just as useful as a green.</p>
+            </div>
+          </div>
+          <div class="htp-step">
+            <span class="htp-step-num">💡</span>
+            <div>
+              <h4>Watch for double letters</h4>
+              <p>Words like SPELL, CLASS, and FLOSS have repeated letters. If you're close, consider doubles.</p>
+            </div>
+          </div>
+          <div class="htp-step">
+            <span class="htp-step-num">💡</span>
+            <div>
+              <h4>Use Practice Mode to build up</h4>
+              <p>If the daily challenge feels tough, Practice Mode lets you play unlimited rounds with no pressure.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <section class="cta-banner">
+    <div class="cta-tiles-bg" id="ctaTiles"></div>
+    <div class="container cta-inner">
+      <h2>Ready to Try It?</h2>
+      <p>Knowledge is one thing. Playing is another.</p>
+      <a href="game-modes.html" class="btn btn-primary btn-large">Play Now →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span class="tile t-w sm">W</span><span class="tile t-o sm">O</span><span class="tile t-r sm">R</span><span class="tile t-d sm">D</span>
+        <span class="logo-text">MASTERS</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="about.html">About</a>
+        <a href="how-to-play.html">How to Play</a>
+        <a href="game-modes.html">Game Modes</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <p class="footer-copy">© 2026 Word Masters. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

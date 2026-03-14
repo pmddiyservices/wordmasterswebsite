@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word Masters — The Ultimate Word Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      <span class="tile t-w">W</span><span class="tile t-o">O</span><span class="tile t-r">R</span><span class="tile t-d">D</span>
+      <span class="logo-text">MASTERS</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="how-to-play.html">How to Play</a></li>
+      <li><a href="game-modes.html">Game Modes</a></li>
+      <li><a href="leaderboard.html">Leaderboard</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="game-modes.html" class="btn btn-nav">Play Now</a>
+    <button class="nav-burger" onclick="toggleMenu()">☰</button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="about.html">About</a>
+    <a href="how-to-play.html">How to Play</a>
+    <a href="game-modes.html">Game Modes</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="contact.html">Contact</a>
+    <a href="game-modes.html" class="btn btn-nav" style="margin-top:1rem">Play Now</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-tiles" id="bgTiles"></div>
+    <div class="hero-content">
+      <div class="hero-tiles" id="heroTiles">
+        <div class="htile" data-letter="W" data-color="correct">W</div>
+        <div class="htile" data-letter="O" data-color="present">O</div>
+        <div class="htile" data-letter="R" data-color="correct">R</div>
+        <div class="htile" data-letter="D" data-color="absent">D</div>
+        <div class="htile" data-letter="S" data-color="correct">S</div>
+      </div>
+      <h1 class="hero-title">Think Fast.<br/>Play Sharp.<br/>Master Words.</h1>
+      <p class="hero-sub">Challenge your vocabulary every day. Compete with players worldwide. Become a Word Master.</p>
+      <div class="hero-ctas">
+        <a href="game-modes.html" class="btn btn-primary">Play Today's Challenge</a>
+        <a href="how-to-play.html" class="btn btn-ghost">How to Play →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">2.4M</span><span class="stat-label">Players</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Daily Return</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">#1</span><span class="stat-label">Word Game</span></div>
+      </div>
+    </div>
+    <div class="hero-board">
+      <div class="mini-board" id="miniBoard"></div>
+    </div>
+  </section>
+
+  <!-- MODES STRIP -->
+  <section class="modes-strip">
+    <div class="container">
+      <h2 class="section-title">Choose Your Challenge</h2>
+      <div class="mode-cards">
+        <a href="game-modes.html" class="mode-card mode-daily">
+          <div class="mode-icon">📅</div>
+          <h3>Daily Challenge</h3>
+          <p>One word. Six attempts. Everyone plays the same puzzle — can you crack it today?</p>
+          <span class="mode-cta">Play Now →</span>
+        </a>
+        <a href="game-modes.html" class="mode-card mode-practice">
+          <div class="mode-icon">🎯</div>
+          <h3>Practice Mode</h3>
+          <p>Sharpen your skills with unlimited puzzles, no pressure, no timer.</p>
+          <span class="mode-cta">Start Practising →</span>
+        </a>
+        <a href="game-modes.html" class="mode-card mode-multi">
+          <div class="mode-icon">⚔️</div>
+          <h3>Multiplayer</h3>
+          <p>Race a friend in real-time. First to solve the word wins bragging rights.</p>
+          <span class="mode-cta">Challenge a Friend →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-strip">
+    <div class="container how-inner">
+      <div class="how-text">
+        <h2 class="section-title">Simple to Learn.<br/>Hard to Master.</h2>
+        <div class="how-steps">
+          <div class="how-step">
+            <span class="step-num">01</span>
+            <div>
+              <h4>Guess the Word</h4>
+              <p>Type any valid 5-letter word and hit Enter to submit your guess.</p>
+            </div>
+          </div>
+          <div class="how-step">
+            <span class="step-num">02</span>
+            <div>
+              <h4>Read the Colours</h4>
+              <p>Green = right letter, right spot. Yellow = right letter, wrong spot. Grey = not in the word.</p>
+            </div>
+          </div>
+          <div class="how-step">
+            <span class="step-num">03</span>
+            <div>
+              <h4>Solve in 6</h4>
+              <p>Use the clues to narrow it down. Solve it in 6 guesses to win.</p>
+            </div>
+          </div>
+        </div>
+        <a href="how-to-play.html" class="btn btn-primary">Full Guide →</a>
+      </div>
+      <div class="how-visual">
+        <div class="example-board" id="exampleBoard"></div>
+        <div class="legend">
+          <div class="legend-item"><span class="legend-tile correct">A</span> Correct position</div>
+          <div class="legend-item"><span class="legend-tile present">B</span> Wrong position</div>
+          <div class="legend-item"><span class="legend-tile absent">C</span> Not in word</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEADERBOARD TEASER -->
+  <section class="lb-strip">
+    <div class="container">
+      <h2 class="section-title">Today's Top Players</h2>
+      <div class="lb-table">
+        <div class="lb-row lb-header">
+          <span>#</span><span>Player</span><span>Score</span><span>Streak</span>
+        </div>
+        <div class="lb-row"><span class="rank gold">1</span><span>LexiconLord</span><span>9,840</span><span>🔥 47</span></div>
+        <div class="lb-row"><span class="rank silver">2</span><span>VowelViking</span><span>9,710</span><span>🔥 32</span></div>
+        <div class="lb-row"><span class="rank bronze">3</span><span>WordWitch99</span><span>9,605</span><span>🔥 28</span></div>
+        <div class="lb-row"><span class="rank">4</span><span>AlphaArcher</span><span>9,480</span><span>🔥 21</span></div>
+        <div class="lb-row"><span class="rank">5</span><span>GrammarGhost</span><span>9,200</span><span>🔥 19</span></div>
+      </div>
+      <a href="leaderboard.html" class="btn btn-ghost" style="margin-top:2rem">Full Leaderboard →</a>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-tiles-bg" id="ctaTiles"></div>
+    <div class="container cta-inner">
+      <h2>Ready to Play?</h2>
+      <p>Join millions of word lovers. Free to play, every single day.</p>
+      <a href="game-modes.html" class="btn btn-primary btn-large">Start Playing Free</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span class="tile t-w sm">W</span><span class="tile t-o sm">O</span><span class="tile t-r sm">R</span><span class="tile t-d sm">D</span>
+        <span class="logo-text">MASTERS</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="about.html">About</a>
+        <a href="how-to-play.html">How to Play</a>
+        <a href="game-modes.html">Game Modes</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <p class="footer-copy">© 2026 Word Masters. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

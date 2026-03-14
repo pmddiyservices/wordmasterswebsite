@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Word Masters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      <span class="tile t-w">W</span><span class="tile t-o">O</span><span class="tile t-r">R</span><span class="tile t-d">D</span>
+      <span class="logo-text">MASTERS</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="how-to-play.html">How to Play</a></li>
+      <li><a href="game-modes.html">Game Modes</a></li>
+      <li><a href="leaderboard.html">Leaderboard</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="game-modes.html" class="btn btn-nav">Play Now</a>
+    <button class="nav-burger" onclick="toggleMenu()">☰</button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="about.html">About</a>
+    <a href="how-to-play.html">How to Play</a>
+    <a href="game-modes.html">Game Modes</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <div class="page-hero">
+    <h1>About Word Masters</h1>
+    <p>We believe word games should be joyful, challenging, and something worth coming back to every single day.</p>
+  </div>
+
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <h2>The Story Behind the Game</h2>
+        <p>Word Masters started as a late-night experiment between two friends who couldn't agree on how to spend a rainy Sunday. One wanted a crossword, the other a speed round. The result was something in between — a daily five-letter challenge that rewards both vocabulary and strategy.</p>
+        <p>Since launching in 2023, over 2 million players have joined the daily ritual. Some play for the streak. Some play for the glory. Most play because it's just a really good way to start the morning.</p>
+        <a href="how-to-play.html" class="btn btn-primary" style="margin-top:1rem">Learn How to Play →</a>
+      </div>
+      <div class="about-visual">
+        <!-- Decorative letter tiles -->
+        <script>
+          const letters = 'WORDMASTERS';
+          const colors = ['#4caf6e','#c9a227','#3a3f55','#4caf6e','#3a3f55','#c9a227','#4caf6e','#c9a227','#3a3f55','#4caf6e','#c9a227'];
+          document.addEventListener('DOMContentLoaded', () => {
+            const vis = document.querySelector('.about-visual');
+            letters.split('').forEach((l,i) => {
+              const t = document.createElement('div');
+              t.className = 'av-tile';
+              t.style.background = colors[i];
+              t.textContent = l;
+              vis.appendChild(t);
+            });
+          });
+        </script>
+      </div>
+    </div>
+
+    <h2 class="section-title">Meet the Team</h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-avatar">🧠</div>
+        <h4>Alex Hartwell</h4>
+        <p>Co-founder & Lead Designer. Former crossword constructor. Drinks too much coffee.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">💻</div>
+        <h4>Sam Okafor</h4>
+        <p>Co-founder & Engineer. Built the first version in a weekend. Still fixing that weekend's code.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">📣</div>
+        <h4>Priya Nair</h4>
+        <p>Head of Community. Runs our Discord, manages social, and has a 214-day streak.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="cta-banner">
+    <div class="cta-tiles-bg" id="ctaTiles"></div>
+    <div class="container cta-inner">
+      <h2>Join the Community</h2>
+      <p>2.4 million players and counting. Your word awaits.</p>
+      <a href="game-modes.html" class="btn btn-primary btn-large">Play Today's Challenge</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span class="tile t-w sm">W</span><span class="tile t-o sm">O</span><span class="tile t-r sm">R</span><span class="tile t-d sm">D</span>
+        <span class="logo-text">MASTERS</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="about.html">About</a>
+        <a href="how-to-play.html">How to Play</a>
+        <a href="game-modes.html">Game Modes</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <p class="footer-copy">© 2026 Word Masters. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
