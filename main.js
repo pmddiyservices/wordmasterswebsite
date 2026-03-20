@@ -9,15 +9,19 @@ function toggleMenu(){document.getElementById('mobileMenu')?.classList.toggle('o
 // Floating gold tiles background
 function buildBgTiles(id){
   const el=document.getElementById(id);if(!el)return;
-  const letters='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+  const words = ['PAROLE','SON','ARTICULATE','BIBLE','TIDINGS','FORMULATE','SCRIPTURE','DISCUSSION','LOGOS','PASSWORD','NEWS','INTELLIGENCE','PHRASE','COUNTERSIGN','WATCHWORD'];
   for(let i=0;i<28;i++){
     const t=document.createElement('div');t.className='bg-tile';
-    t.textContent=letters[Math.floor(Math.random()*letters.length)];
+    t.textContent=words[Math.floor(Math.random()*words.length)];
     t.style.left=Math.random()*100+'%';
     t.style.animationDuration=(8+Math.random()*12)+'s';
     t.style.animationDelay=(-Math.random()*15)+'s';
-    const s=(2+Math.random()*2)+'rem';t.style.width=t.style.height=s;
-    t.style.fontSize=(1+Math.random())+'rem';
+    const s=(2+Math.random()*2)+'rem';
+    t.style.width='auto';
+    t.style.height=s;
+    t.style.padding = '0.4rem 0.9rem';
+    t.style.whiteSpace = 'nowrap';
+    t.style.fontSize=(0.5+Math.random()*0.5)+'rem';
     el.appendChild(t);
   }
 }
